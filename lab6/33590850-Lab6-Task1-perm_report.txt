@@ -1,0 +1,11 @@
+Files in folder1
+-----------------------
+Files in folder1
+total 4
+-rw-rw-r-- 1 student student 15 Oct 24 13:14 file.txt
+Files with 777 permissions
+----------------------------------------
+
+Files owned by root
+----------------------------
+

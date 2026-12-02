@@ -1,0 +1,6 @@
+First 5 non-system users
+Username: nobody, UID: 65534, GID: 65534, Shell: /usr/sbin/nologin, Home: /nonexistent
+Username: student, UID: 1001, GID: 1001, Shell: /bin/bash, Home: /home/student
+Username: fit-admin, UID: 1002, GID: 1002, Shell: /bin/bash, Home: /home/fit-admin
+Username: alpha, UID: 1003, GID: 1004, Shell: /bin/bash, Home: /home/alpha
+Username: beta, UID: 1004, GID: 1005, Shell: /bin/bash, Home: /home/beta

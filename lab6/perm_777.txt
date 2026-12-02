@@ -1,0 +1,17 @@
+Files in home directory
+-----------------------
+Files in home directory
+total 40
+drwxr-xr-x 2 student student 4096 Jul 16  2020 Desktop
+drwxr-xr-x 3 student student 4096 Jul 19  2020 Documents
+drwxr-xr-x 2 student student 4096 Aug  1  2020 Downloads
+drwxrwxr-x 6 student student 4096 Oct 24 12:58 fit2100
+drwxr-xr-x 2 student student 4096 Jul 16  2020 Music
+drwxr-xr-x 2 student student 4096 Jul 16  2020 Pictures
+drwxr-xr-x 2 student student 4096 Jul 16  2020 Public
+drwx------ 4 student student 4096 Aug  1  2020 snap
+drwxr-xr-x 2 student student 4096 Aug  1  2020 Templates
+-rw-rw-r-- 1 student student    0 Jul 22  2020 Untitled.txt
+drwxr-xr-x 2 student student 4096 Jul 16  2020 Videos
+Files with 777 permissions
+----------------------------------------

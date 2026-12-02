@@ -1,0 +1,6 @@
+Reading from userlist.txt and creating users
+Fri 24 Oct 2025 13:44:05 AEDT
+User alpha already exists.
+User beta already exists.
+User gamma already exists.
+User fish created and added to fit2100 group.

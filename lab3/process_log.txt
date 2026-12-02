@@ -1,0 +1,22 @@
+=== Job Execution Log ===
+Lab 3 - Tracking Started: Mon 01 Sep 2025 17:01:03 AEST
+=================================
+
+Task A started at Mon 01 Sep 2025 17:01:03 AEST
+Task A runtime: 3 seconds
+Task A finished at Mon 01 Sep 2025 17:01:06 AEST
+
+================================================
+
+Task B started at Mon 01 Sep 2025 17:01:06 AEST
+Task B runtime: 5 seconds
+Task B finished at Mon 01 Sep 2025 17:01:11 AEST
+
+================================================
+
+Task C started at Mon 01 Sep 2025 17:01:11 AEST
+Task C runtime: 7 seconds
+Task C finished at Mon 01 Sep 2025 17:01:18 AEST
+
+================================================
+

@@ -1,0 +1,248 @@
+--- Permission Report ---
+File: /etc/adduser.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/apg.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/appstream.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/brltty.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/ca-certificates.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/debconf.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/deluser.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/e2scrub.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/fprintd.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/fuse.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/gai.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/hdparm.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/host.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/kernel-img.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/kerneloops.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/ld.so.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/libao.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/libaudit.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/logrotate.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/ltrace.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/mke2fs.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/mtools.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/nsswitch.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/pam.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/pnm2ppa.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/popularity-contest.conf
+Owner: root
+Group: root
+Permissions: -rw-rw-r--
+
+==================================================
+
+File: /etc/resolv.conf
+Owner: root
+Group: root
+Permissions: lrwxrwxrwx
+This file is world-writable
+
+==================================================
+
+File: /etc/rsyslog.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/rygel.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/sensors3.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/smi.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/sysctl.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/ucf.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/usb_modeswitch.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+File: /etc/xattr.conf
+Owner: root
+Group: root
+Permissions: -rw-r--r--
+
+==================================================
+
+Number of world-writable files: 1

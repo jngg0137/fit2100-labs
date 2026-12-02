@@ -1,0 +1,32 @@
+Search for hidden files
+/home/student/fit2100/lab4/.race.lock
+/home/student/fit2100/lab5/.race.lock
+/home/student/.dmrc
+/home/student/snap/chromium/1244/.last_revision
+/home/student/snap/snap-store/467/.last_revision
+/home/student/snap/snap-store/1216/.last_revision
+/home/student/.Xauthority
+/home/student/.java/.userPrefs/.userRootModFile.student
+/home/student/.java/.userPrefs/.user.lock.student
+/home/student/.xsession-errors
+/home/student/.joe_state
+/home/student/.xsession-errors.old
+/home/student/.profile
+/home/student/.bashrc
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/https+++chat.google.com/cache/.padding
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/https+++chat.google.com/.metadata-v2
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/https+++meet.google.com/cache/.padding
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/https+++meet.google.com/.metadata-v2
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/https+++mail.google.com/cache/.padding
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/https+++mail.google.com/.metadata-v2
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/default/moz-extension+++f299b5ad-57c4-43db-a021-11fe91044f70^userContextId=4294967295/.metadata-v2
+/home/student/.mozilla/firefox/zn7jf06g.default-release/storage/permanent/chrome/.metadata-v2
+/home/student/.mozilla/firefox/zn7jf06g.default-release/.parentlock
+/home/student/.bash_history
+/home/student/.bashrc~
+/home/student/.sudo_as_admin_successful
+/home/student/.bash_logout
+-----
+Search for SUID files
+-----
+Search for SGID files
